@@ -1,0 +1,6 @@
+{
+  "name": "Pawsitive Homes",
+  "description": "A delightful, highly interactive dog adoption gallery, care services hub, and supportive community for joining forever families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
